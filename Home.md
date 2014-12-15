@@ -1,12 +1,12 @@
-﻿The Plan
-Version 0
-0.1	A. Setup a basic Client server
+# ﻿The Plan
+## Version 0
+**0.1	A. Setup a basic Client server**
 	- Connect 		<- done
 	- Accept 		<- done
 	- Send Messages		<- done
 	- Receive messages 	<- done
---------------------------------------------------------------------------------
-0.2 	A. Make a GUI.
+
+**0.2 	A. Make a GUI.**
 	- Design layout
 	- Find cross-platform library (GTK?)
 	- program in support for all features
@@ -35,8 +35,8 @@ Version 0
 	- Alternatively find libraries to do this.
 	D. Implement ways to get around different NAT setups.
 	- We all love/hate NAT's.
-----------------------------------------------------------------------------------
-0.4	A. Create a search person server 
+
+**0.4	A. Create a search person server **
 	- Make a versatile communication format. (We are not the NSA).
 	- Code a simple server program that can communicate with the DSN.
 	- Perhaps add a NAT hole punching service?
@@ -46,9 +46,9 @@ Version 0
 	- Even the funny bugs. 
 	D. Add funny documentation.
 	- It must be funny!
-----------------------------------------------------------------------------------
-0.5 ??? 
-----------------------------------------------------------------------------------
 
-Version 1:
+**0.5 ??? **
+
+
+## Version 1:
 1.0 Created new road map for future features
