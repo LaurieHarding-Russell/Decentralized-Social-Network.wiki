@@ -36,7 +36,7 @@
 	**D. Implement ways to get around different NAT setups.**
 	- We all love/hate NAT's.
 
-**0.4	A. Create a search person server **
+**0.4	A. Create a search person server ** 
 	- Make a versatile communication format. (We are not the NSA).
 	- Code a simple server program that can communicate with the DSN.
 	- Perhaps add a NAT hole punching service?
