@@ -11,40 +11,40 @@
 	- Find cross-platform library (GTK?)
 	- program in support for all features
 	- Make user page!
-	B. Write code to support windows
+	**B. Write code to support windows**
 	- Make more cross-platform. 
 	- Fix any bugs, make it more efficient
 	- Maybe add thread pools. Change from a array to other data structure.
-	C. Add Security
+	**C. Add Security**
 	- Encryption (RSA, one touch pads, etc)
 	- Hashing
 	- Research existing Security libraries.
-	D. Research getting around NAT
+	**D. Research getting around NAT**
 	- Hole punching?
 	- Preferably alternatives that don't require a third party server.
 	- Try to implement
-----------------------------------------------------------------------------------
-0.3	A. Make a phone app that DSN forwards data too.
+
+**0.3	A. Make a phone app that DSN forwards data too.**
 	- make a versatile communication format. 
 	- Code a simple app that can communicate with the DSN
-	B. Create installer
+	**B. Create installer**
 	- Package all dependencies.
-	C. Transfer media
+	**C. Transfer media**
 	- Support the transfer of different picture formats. Add Picture viewer.
 	- Support the transfer of simple movie formats. Movie viewer
 	- Alternatively find libraries to do this.
-	D. Implement ways to get around different NAT setups.
+	**D. Implement ways to get around different NAT setups.**
 	- We all love/hate NAT's.
 
 **0.4	A. Create a search person server **
 	- Make a versatile communication format. (We are not the NSA).
 	- Code a simple server program that can communicate with the DSN.
 	- Perhaps add a NAT hole punching service?
-	B. Get User input. 
+	**B. Get User input.** 
 	- Test. Fix.
-	C. Fix all the Bugs!
+	**C. Fix all the Bugs!**
 	- Even the funny bugs. 
-	D. Add funny documentation.
+	**D. Add funny documentation.**
 	- It must be funny!
 
 **0.5 ??? **
