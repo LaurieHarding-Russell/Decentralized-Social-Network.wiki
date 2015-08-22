@@ -9,6 +9,7 @@
 **0.2 	A. Make a GUI.**  
 	- Design layout  
 	- Find cross-platform library (GTK?) <- done 
+
 	- program in support for all features  
 	- Make user page!  
 	**B. Write code to support windows**  
@@ -34,7 +35,8 @@
 	- Support the transfer of simple movie formats. Movie viewer  
 	- Alternatively find libraries to do this.  
         - File sharing! Rate who you trust. Share with who they trust.
-	**D. Implement ways to get around different NAT setups.**  
+
+	**D. Implement ways to get around different NAT setups.**
 	- We all love/hate NAT's.  
 
 **0.4	A. Create a search person server**  
