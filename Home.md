@@ -25,12 +25,10 @@
 	- Preferably alternatives that don't require a third party server.  
 	- Try to implement  
 
-**0.3	A. Make a phone app that DSN forwards data too.**  
-	- make a versatile communication format.   
-	- Code a simple app that can communicate with the DSN  
-	**B. Create installer**  
+**0.3	
+	A. Create installer**  
 	- Package all dependencies.   
-	**C. Transfer media**  
+	B. Transfer media**  
 	- Support the transfer of different picture formats. Add Picture viewer.  
 	- Support the transfer of simple movie formats. Movie viewer  
 	- Alternatively find libraries to do this.  
@@ -39,17 +37,16 @@
 	**D. Implement ways to get around different NAT setups.**
 	- We all love/hate NAT's.  
 
-**0.4	A. Create a search person server**  
+**0.4	Create a search person server**  
 	- Make a versatile communication format. (We are not the NSA).  
 	- Code a simple server program that can communicate with the DSN.  
 	- Perhaps add a NAT hole punching service?  
-	**B. Get User input.**   
-	- Test. Fix.  
-	**C. Fix all the Bugs!**  
+	Add support for Proxies
+        - Choose your proxies path.
+	Fix all the Bugs!**  
 	- Even the funny bugs.  
 	**D. Add funny documentation.**  
 	- It must be funny!  
-
 **0.5 ??? **  
 
 
