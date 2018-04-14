@@ -1,57 +1,11 @@
-# ﻿The Plan  
-## Version 0  
-**0.1	A. Setup a basic Client server**  
-	- Connect 		<- done  
-	- Accept 		<- done  
-	- Send Messages		<- done  
-	- Receive messages 	<- done  
+# DSN
+**What are the goals of a social network?**
+1. To communicate.
+2. Find people.
+3. Connect to people.
 
-**0.2 	A. Make a GUI.**  
-	- Design layout  
-	- Find cross-platform library (GTK?) <- done 
+**What is the solution?**
+A DSN standard that everyone can follow. (This would be like W3's html/css/javascript standards.) This project will be an implementation of that standard.
 
-	- program in support for all features  
-	- Make user page!  
-	**B. Write code to support windows**  
-	- Make more cross-platform.   <-- done
-	- Fix any bugs, make it more efficient  
-	- Maybe add thread pools. Change from a array to other data structure.  
-	**C. Add Security**  
-	- Encryption (RSA, one touch pads, etc)  
-	- Hashing  
-	- Research existing Security libraries.  
-	**D. Research getting around NAT**  
-	- Hole punching?  
-	- Preferably alternatives that don't require a third party server.  
-	- Try to implement  
-
-**0.3	
-	A. Create installer**  
-	- Package all dependencies.   
-	B. Transfer media**  
-	- Support the transfer of different picture formats. Add Picture viewer.  
-	- Support the transfer of simple movie formats. Movie viewer  
-	- Alternatively find libraries to do this.  
-        - File sharing! Rate who you trust. Share with who they trust.
-
-	**D. Implement ways to get around different NAT setups.**
-	- We all love/hate NAT's.  
-
-**0.4	Create a search person server**  
-	- Make a versatile communication format. (We are not the NSA).  
-	- Code a simple server program that can communicate with the DSN.  
-	- Perhaps add a NAT hole punching service?  
-	Add support for Proxies
-        - Choose your proxies path.
-	Fix all the Bugs!**  
-	- Even the funny bugs.  
-	**D. Add funny documentation.**  
-	- It must be funny!  
-**0.5 ??? **  
-
-
-## Version 1:  
-1.0 Created new road map for future features  
--------------------------------------------------------------------------------------  
-1.1 A. Create Completely customizable layout generator.  
-?  
+**Wait, Why?**
+People want different things. Some people want to be in control of there data. Some people want something that is easy to use. Some people want VR! One product, or even one project like this cannot be optimal for everyone. However, having multiple products that can't talk to each other doesn't work since it breaks with all three goals of a decentralised network. Going forward with this project I will start creating a minimalistic standard that everyone can use while still communicating, finding, and connecting with friends. Will anyone use it? Probably not. Will anyone read this? I'm guessing no. Why am I doing this? For Funzies, projects are fun, but they do need goals.  
